@@ -28,7 +28,7 @@ export default async function NamePage() {
     return (
         <div className="flex flex-col">
             <span className="text-5xl my-2">
-                Listado de Pokèmons <small>estatico</small>
+                Listado de Pokèmons <small className="text-blue-400">estatico</small>
             </span>
             <PokemonGrid pokemons={pokemons} />
         </div>
